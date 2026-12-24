@@ -23,6 +23,22 @@ class GuideNumbers(unittest.TestCase):
         self.assertAlmostEqual(first, 443.5, places=1)
         self.assertEqual(int(first) + 0.30 * 3 * 460, 857)
 
+    def test_practice_reports(self):
+        small = breakeven(650, 300, 20, 10, 130, confirm=.85, deliver=.80)["breakeven_cpa"]
+        self.assertAlmostEqual(small, 195.5)
+        self.assertAlmostEqual(180 * 1.15 - small, 11.5)
+        self.assertEqual(12000 / 40, 300)
+        self.assertEqual(1100 / 2500, 0.44)
+        self.assertEqual((4500 - 3000) / (16 - 12), 375)
+        self.assertEqual(6000 / 300 * 120 / 6, 400)
+        self.assertEqual(round(ab_test(2000, 50, 2000, 62)["p_value"], 2), 0.25)
+        dhaka, outside = (breakeven(**BOX, deliver=d)["breakeven_cpa"] for d in (.92, .70))
+        self.assertEqual((round(dhaka), round(outside)), (378, 256))
+        self.assertEqual((round(dhaka - 290), round(290 - outside)), (88, 34))
+        first = breakeven(**BOX, deliver=.85)["breakeven_cpa"] - 370
+        self.assertEqual((round(first), round(first + .765 * .30 * 460)), (-31, 75))
+        self.assertEqual((18000 - 12000) / (48 - 40), 750)
+
     def test_growth_story(self):
         stages = [
             (dict(orders=120, cpa=250, confirm=.90, deliver=.85, aov=990, margin=470), 92, 91080, 10840),

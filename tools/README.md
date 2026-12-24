@@ -22,6 +22,8 @@ Break even ROAS         : 2.92
 Target CPA              : ৳263
 ```
 
+`capi.py` আলাদা: server থেকে Meta তে Purchase পাঠায়, `--send` না দিলে শুধু দেখায়। [কীভাবে](../advanced/03-capi-server.md)।
+
 `confirm` আর `deliver` দশমিকে: 90 ভাগ মানে 0.90। Ads এ VAT লাগলে Ads Manager এর CPA কে 1.15 দিয়ে গুণ করে তুলনা করো।
 
-Guide এর মূল হিসাবগুলো মেলে কিনা: `python3 tools/test_marketing.py`
+Guide এর মূল হিসাবগুলো মেলে কিনা: `python3 tools/test_marketing.py` আর `python3 tools/test_capi.py`

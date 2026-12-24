@@ -61,8 +61,8 @@ fbq("track", "Purchase", { value: 990, currency: "BDT" }, { eventID: "order-1048
 import hashlib
 
 def clean_phone(raw):
-    digits = "".join(ch for ch in raw if ch.isdigit())
-    return digits if digits.startswith("88") else "88" + digits
+    digits = "".join(ch for ch in raw if ch.isdigit()).lstrip("0")
+    return digits if digits.startswith("880") else "880" + digits
 
 event = {
     "event_name": "Purchase",
@@ -80,6 +80,8 @@ event = {
 ```
 
 ফোন আর email SHA256 এ hash করে যায়, IP আর user agent যায় সোজা। Access token server এ রাখো, browser এ কখনো না। Meta এর docs বলছে Event Match Quality 6 বা তার উপরে রাখার চেষ্টা করতে।
+
+**`event_time` 7 দিনের বেশি পুরোনো হলে পুরো request বাতিল হয়।** চালানোর মতো code, queue আর ভুল ধরার উপায়: [নিজের server থেকে CAPI](../advanced/03-capi-server.md)।
 
 ## COD এর আসল সমস্যা
 
@@ -115,7 +117,7 @@ python3 tools/marketing.py utm --url https://example.com/box --source facebook \
 3. **Funnel exploration:** কোথায় ঝরছে
 4. **Advertising → attribution:** কোন channel সাহায্য করছে
 
-`purchase` কে Key event বানাও। Data retention 14 মাস করো (default 2 মাস)। নিজের অফিসের traffic বাদ দাও।
+`purchase` কে Key event বানাও। Data retention 2 মাসে থাকলে 14 মাস করো। নিজের অফিসের traffic বাদ দাও।
 
 ## Privacy
 

@@ -11,7 +11,7 @@
 | Paid ads | সংখ্যা ভালো লাগে, চাপ নিতে পারো |
 | Creative আর copy | মানুষ আর গল্প ভালো লাগে |
 | SEO | ধৈর্য আছে, লেখা আর technical দুটোই |
-| Tracking আর marketing engineering | Developer। চাহিদা আছে, লোক কম |
+| Tracking আর marketing engineering | Developer। Code আর marketing দুটোই জানা লোক কম, এটা আমার দেখা, জরিপ না |
 | Email, WhatsApp, retention | গোছানো, system বানাতে ভালো লাগে |
 
 **Software engineer হলে** tracking, CAPI, automation আর report দিয়ে ঢোকো। বেশিরভাগ marketer এটা পারে না, আর বেশিরভাগ developer এর ব্যবসার দিকটা জানা নেই।

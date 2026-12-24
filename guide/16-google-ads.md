@@ -24,7 +24,7 @@ Meta তে তুমি মানুষকে থামাও। Google এ ম
 | **Demand Gen** | YouTube, Shorts, Discover, Gmail | Meta এর মতো visual ad |
 | **Video, App** | YouTube, app install | দরকার মতো |
 
-Shopping আর Merchant Center তোমার দেশে কতটা চালু, account খোলার আগে Google এর তালিকায় দেখো।
+**Shopping নিয়ে সাবধান:** Merchant Center এর দেশের তালিকায় বাংলাদেশ নেই (ডিসেম্বর 2026)। বিকল্প আর PMax এর বিস্তারিত: [Shopping আর PMax, গভীরে](../advanced/07-google-shopping-pmax.md)।
 
 Dynamic Search Ads উঠে যাচ্ছে, AI Max এ বদলে দেওয়ার কথা ফেব্রুয়ারি 2027 থেকে। নতুন করে DSA শিখো না।
 
@@ -105,7 +105,7 @@ Target হঠাৎ অনেক কমিও না, traffic শুকিয়
 ## Performance Max, সাবধানে
 
 - আলাদা product দলের আলাদা asset group
-- Search theme, negative keyword আর brand exclusion ব্যবহার করো
+- Search theme, negative keyword আর brand exclusion ব্যবহার করো। Negative শুধু Search আর Shopping অংশে কাজ করে, YouTube বা Display এ না
 - নিজের video দাও, না দিলে Google নিজে একটা বাজে বানিয়ে নিতে পারে
 - **কোন channel এ টাকা যাচ্ছে** report দেখো
 - পুরোনো customer বাদ দিয়ে দেখো নতুন কত আসছে

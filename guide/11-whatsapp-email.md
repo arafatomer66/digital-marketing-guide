@@ -51,7 +51,9 @@
 
 ## WhatsApp Business app না API?
 
-দিনে 50টা chat পর্যন্ত **app** ই যথেষ্ট: label, quick reply, catalog। একাধিক agent বা automation লাগলে **API (WhatsApp Business Platform)**। সেখানে নিজে থেকে message পাঠাতে অনুমোদিত template লাগে, আর template message এ খরচ আছে। দাম দেশ আর ধরনভেদে বদলায়, Meta এর rate card দেখো।
+দিনে 50টা chat পর্যন্ত **app** ই যথেষ্ট: label, quick reply, catalog। একাধিক agent বা automation লাগলে **API (WhatsApp Business Platform)**। Customer message দিলে **24 ঘণ্টার** একটা জানালা খোলে, তখন সাধারণ উত্তর দেওয়া যায়। এর বাইরে শুধু অনুমোদিত template: marketing, utility, বা authentication।
+
+খরচ হয় প্রতিটা পৌঁছানো message এ, ধরন আর দেশ অনুযায়ী। বাংলাদেশের আলাদা rate আছে। অক্টোবর 2026 এ নিয়ম আবার বদলেছে, তাই [Meta এর pricing page](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing) দেখে হিসাব করো।
 
 ## Chatbot
 

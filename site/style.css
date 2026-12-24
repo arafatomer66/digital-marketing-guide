@@ -384,3 +384,8 @@ h1, h2, h3, .hero h1 { line-height: 1.35; }
 .headrow h2 { font-size: clamp(1.8rem, 1.4rem + 1.5vw, 2.5rem); }
 .facts-row { align-items: baseline; }
 .bars i[style*="--w:0.000"] { width: 0; }
+.deep { list-style: none; margin: 30px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; }
+.deep a { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 72px; padding: 14px 4px; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 600; line-height: 1.4; }
+.deep a:hover { color: var(--accent); } .deep .i { color: var(--accent); }
+.deep small { display: block; font-weight: 400; color: var(--soft); }
+@media (max-width: 640px) { .deep { grid-template-columns: minmax(0, 1fr); } }

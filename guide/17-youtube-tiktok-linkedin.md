@@ -26,9 +26,11 @@ Google Ads থেকেই চলে, এখন বিক্রির জন্�
 
 বাংলাদেশ থেকে account আর payment আগে নিশ্চিত করো ([module 13](13-ads-basics.md))। না হলে organic TikTok দিয়ে শুরু, আর সেরা video Meta তে চালাও।
 
+30 দিনের পরীক্ষা, ধাপে ধাপে: [TikTok, গভীরে](../advanced/06-tiktok.md)।
+
 ## LinkedIn
 
-শুধু B2B তে, আর শুধু যখন একটা customer এর দাম অনেক বেশি। Click অন্য platform এর কয়েক গুণ দামি।
+শুধু B2B তে, আর শুধু যখন একটা customer এর দাম অনেক বেশি। Click সাধারণত অন্য platform এর চেয়ে দামি।
 
 - Targeting: পদ, company size, industry, নির্দিষ্ট company এর list
 - **Thought Leader ads:** company page না, একজন মানুষের post কে ad বানানো

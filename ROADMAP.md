@@ -38,6 +38,20 @@ Code পারো, মানুষ আর বিক্রি নতুন।
 | 12 থেকে 13 | 21, 22 |
 | 14 | 24, portfolio |
 
+## এরপর: গভীরে
+
+ভিত্তি শেষ হলে, যেটা এখন দরকার শুধু সেটা:
+
+| দরকার | পাতা | কোন module এর পর |
+|---|---|---|
+| Ad এর লেখা দুর্বল | [30টা ad](advanced/01-30-ad.md) | 06 |
+| Report বুঝি না | [10টা report](advanced/02-onushilon.md) | 13 |
+| Tracking ফাঁক | [Server থেকে CAPI](advanced/03-capi-server.md) | 12 |
+| Google থেকে free মানুষ | [SEO](advanced/04-seo.md) | 10 |
+| Video slow বা কাঁচা | [Editing](advanced/05-video-editing.md) | 08 |
+| Meta লাভে আছে, দ্বিতীয় platform | [TikTok](advanced/06-tiktok.md) | 17 |
+| Google Search লাভে আছে | [Shopping আর PMax](advanced/07-google-shopping-pmax.md) | 16 |
+
 ## সপ্তাহের ছক
 
 - **3 ঘণ্টা** পড়া

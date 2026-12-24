@@ -40,17 +40,19 @@ def title_of(path):
 
 
 GUIDE = [str(p.relative_to(ROOT)) for p in sorted((ROOT / "guide").glob("*.md"))]
+ADVANCED = [str(p.relative_to(ROOT)) for p in sorted((ROOT / "advanced").glob("0*.md"))]
 EXAMPLES = [str(p.relative_to(ROOT)) for p in sorted((ROOT / "example").glob("0*.md"))]
 TEMPLATES = [str(p.relative_to(ROOT)) for p in sorted((ROOT / "templates").glob("*.md")) if p.name != "README.md"]
 NAV = [("শুরু", ["MINDSET.md", "ROADMAP.md"])]
 NAV += [(name, [GUIDE[i] for i in idx]) for name, _, idx in PHASES]
 NAV += [
+    ("Advanced", ADVANCED),
     ("পুরো উদাহরণ", ["example/README.md"] + EXAMPLES),
     ("Templates", ["templates/README.md"] + TEMPLATES),
     ("Reference", ["tools/README.md", "GLOSSARY.md", "RESOURCES.md"]),
 ]
 PAGES = [p for _, pages in NAV for p in pages]
-TITLES = {p: re.sub(r"^(উদাহরণ \d+: |\d+\. )", "", title_of(p)) for p in PAGES}
+TITLES = {p: re.sub(r"^(উদাহরণ \d+: |গভীরে \d+: |\d+\. )", "", title_of(p)) for p in PAGES}
 TITLES.update({"templates/README.md": "সব template", "example/README.md": "উদাহরণ নিয়ে"})
 
 
@@ -66,8 +68,8 @@ def href(target, page_out):
 
 def label(src):
     """Module 06 or উদাহরণ 2. Empty for other pages."""
-    m = re.match(r"(?:উদাহরণ (\d+): |(\d+)\. )", title_of(src))
-    return "" if not m else f"Module {m[2]}" if m[2] else f"উদাহরণ {m[1]}"
+    m = re.match(r"(?:(উদাহরণ|গভীরে) (\d+): |(\d+)\. )", title_of(src))
+    return "" if not m else f"Module {m[3]}" if m[3] else f"{m[1]} {m[2]}"
 
 
 def length(src):
@@ -289,7 +291,8 @@ def home(version):
         phases += (f'<details class="part p{n + 1}"{" open" if n == 0 else ""}><summary><span class="num" aria-hidden="true">{n + 1}</span><span><b>{name}</b><span>{text}</span></span>'
                    f'<small>{len(idx)}টা module, সপ্তাহ {week} থেকে {week + weeks - 1}</small></summary><ol>{rows}</ol></details>')
         week += weeks
-    values = dict(phases=phases, modules=str(len(GUIDE)), weeks=str(sum(WEEKS)),
+    deep = "".join(f'<li><a href="{href(p, out)}"><span>{esc(TITLES[p])}<small>{length(p)}</small></span>{icon("arrow-right")}</a></li>' for p in ADVANCED)
+    values = dict(phases=phases, deep=deep, modules=str(len(GUIDE)), weeks=str(sum(WEEKS)),
                   ntemplates=str(len([p for p in (ROOT / "templates").iterdir() if p.name != "README.md"])),
                   mindset=href("MINDSET.md", out), roadmap=href("ROADMAP.md", out), first=href(EXAMPLES[0], out),
                   growth=href(EXAMPLES[1], out), money=href(GUIDE[2], out), templates=href("templates/README.md", out),

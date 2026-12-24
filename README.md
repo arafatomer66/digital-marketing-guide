@@ -7,7 +7,7 @@
 **একটা product হাতে নিয়ে শুরু, শেষে নিজের হাতে লাভে ads চালানো।** Bangla তে, বাংলাদেশের বাস্তবতা ধরে: COD, return, bKash, VAT, slow internet।
 
 ![modules](https://img.shields.io/badge/modules-25-07393b?style=flat-square)
-![templates](https://img.shields.io/badge/templates-12-07393b?style=flat-square)
+![templates](https://img.shields.io/badge/templates-13-07393b?style=flat-square)
 ![examples](https://img.shields.io/badge/examples-2-07393b?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC%20BY%204.0-07393b?style=flat-square)
 
@@ -83,11 +83,23 @@ flowchart LR
 | 23 | [90 দিনের launch](guide/23-launch-90-din.md) | গেট, COD, কাগজপত্র |
 | 24 | [আয় আর career](guide/24-career.md) | Portfolio, client, দাম |
 
+## গভীরে
+
+| # | পাতা | শিখবে |
+|---|---|---|
+| 1 | [30টা Bangla ad](advanced/01-30-ad.md) | দুর্বল লাইন থেকে ভালো, কারণ সহ |
+| 2 | [10টা report, উত্তর সহ](advanced/02-onushilon.md) | সমস্যা ধরা, নিজে করে |
+| 3 | [Server থেকে CAPI](advanced/03-capi-server.md) | চালানোর মতো code, test সহ |
+| 4 | [SEO](advanced/04-seo.md) | Page map, schema, রুটিন |
+| 5 | [Video editing](advanced/05-video-editing.md) | 90 মিনিটে 3টা ad |
+| 6 | [TikTok](advanced/06-tiktok.md) | 30 দিনের পরীক্ষা |
+| 7 | [Google Shopping আর PMax](advanced/07-google-shopping-pmax.md) | Feed, আসল বাড়তি order |
+
 ## হাতে কলমে
 
 - [প্রথম মাসের পুরো উদাহরণ](example/01-prothom-mash.md): interview থেকে লাভের হিসাব
 - [৳1 লাখ থেকে বড় ecommerce](example/02-choto-theke-boro.md): চার ধাপ, কোথায় প্রায় ডোবে
-- [12টা template](templates/README.md), [calculator](tools/README.md), [শব্দের তালিকা](GLOSSARY.md), [উৎস](RESOURCES.md)
+- [13টা template](templates/README.md), [calculator](tools/README.md), [শব্দের তালিকা](GLOSSARY.md), [উৎস](RESOURCES.md)
 
 ## সৎ কথা
 

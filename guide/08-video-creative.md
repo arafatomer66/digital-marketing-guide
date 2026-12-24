@@ -36,7 +36,7 @@ Studio লাগে না। ফোন, জানালার আলো আর 
 9. আপত্তির উত্তর, comment এর screenshot দিয়ে
 10. Static ছবি: একটা দাবি, একটা ছবি, দাম
 
-Static ছবি অবহেলা কোরো না। বানাতে 20 মিনিট, আর প্রায়ই video কে হারায়।
+Static ছবি অবহেলা কোরো না। বানাতে 20 মিনিট, আর কখনো কখনো video কেও হারায়। তাই দুটোই test করো।
 
 ## UGC জোগাড়
 
@@ -45,6 +45,8 @@ Customer কে delivery এর 5 দিন পর লেখো: "একটা 2
 ## Editing
 
 CapCut বা যেকোনো free editor যথেষ্ট। ক্রম: ফাঁকা জায়গা কাটো → hook আগে আনো → caption → শব্দ সমান → শেষে লেখা CTA। Ads এ জনপ্রিয় গান দিও না, copyright এ আটকাবে। Platform এর commercial library থেকে নাও।
+
+মিনিট ধরে ধরে পুরো কাজ: [Video editing, হাতে ধরে](../advanced/05-video-editing.md)।
 
 ## এক shoot থেকে অনেক ad
 
