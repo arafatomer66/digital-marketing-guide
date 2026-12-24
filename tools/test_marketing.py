@@ -1,0 +1,56 @@
+"""Guide এর সংখ্যাগুলো সত্যি মেলে কিনা। চালাও: python3 tools/test_marketing.py"""
+import unittest
+
+from marketing import ab_test, breakeven, month, sample_size, utm
+
+BOX = dict(price=990, product=480, packaging=30, cod_fee=10, return_cost=150, confirm=0.90)
+
+
+class GuideNumbers(unittest.TestCase):
+    def test_module_02(self):
+        r = breakeven(**BOX, deliver=0.85, profit=100)
+        self.assertEqual(r["margin"], 470)
+        self.assertEqual(round(r["breakeven_cpa"]), 339)
+        self.assertEqual(round(r["breakeven_roas"], 2), 2.92)
+        self.assertEqual(round(r["target_cpa"]), 263)
+
+    def test_fewer_returns(self):
+        self.assertEqual(round(breakeven(**BOX, deliver=0.92)["breakeven_cpa"]), 378)
+
+    def test_ltv_first_order(self):
+        r = breakeven(**BOX, deliver=0.85)
+        first = r["breakeven_cpa"] / r["delivered_rate"]
+        self.assertAlmostEqual(first, 443.5, places=1)
+        self.assertEqual(int(first) + 0.30 * 3 * 460, 857)
+
+    def test_growth_story(self):
+        stages = [
+            (dict(orders=120, cpa=250, confirm=.90, deliver=.85, aov=990, margin=470), 92, 91080, 10840),
+            (dict(orders=600, cpa=270, confirm=.92, deliver=.88, aov=1150, margin=560, repeat=100, repeat_cost=10,
+                  fixed=60000), 486, 673900, 95260),
+            (dict(orders=2200, cpa=290, confirm=.93, deliver=.90, aov=1350, margin=600, repeat=900, repeat_cost=10,
+                  fixed=700000), 1841, 3700350, 266850),
+            (dict(orders=7000, cpa=320, confirm=.94, deliver=.92, aov=1500, margin=650, repeat=6000, repeat_cost=10,
+                  fixed=3500000), 6054, 18081000, 1956200),
+        ]
+        for inputs, delivered, revenue, profit in stages:
+            r = month(return_cost=150, **inputs)
+            self.assertEqual((r["delivered"], r["revenue"], round(r["profit"])), (delivered, revenue, profit))
+        no_repeat = month(return_cost=150, **{**stages[3][0], "repeat": 0})
+        self.assertEqual(round(no_repeat["profit"]), -1883800)
+
+    def test_ab(self):
+        self.assertTrue(4500 < sample_size(0.025, 0.035) < 4600)
+        self.assertLess(ab_test(4600, 115, 4600, 161)["p_value"], 0.05)
+        self.assertGreater(ab_test(400, 10, 400, 14)["p_value"], 0.05)
+        with self.assertRaises(ValueError):
+            sample_size(0.02, 0.02)
+
+    def test_utm(self):
+        link = utm("https://example.com/box?ref=1&utm_source=old", "Facebook", "paid_social", "Box Sales Jan", "Sponge31 Hook A")
+        self.assertEqual(link, "https://example.com/box?ref=1&utm_source=facebook&utm_medium=paid_social"
+                               "&utm_campaign=box_sales_jan&utm_content=sponge31_hook_a")
+
+
+if __name__ == "__main__":
+    unittest.main()
