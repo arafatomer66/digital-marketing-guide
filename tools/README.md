@@ -8,6 +8,7 @@ Python 3 লাগে, আর কিছু install করতে হয় না
 | `month` | এক মাসের আসল লাভ, repeat আর স্থায়ী খরচ সহ |
 | `samplesize` | A/B test এ কত visitor লাগবে |
 | `abtest` | পার্থক্যটা সত্যি নাকি ভাগ্য |
+| `luck` | শুধু ভাগ্যে order কত ওঠানামা করে |
 | `utm` | একই নিয়মে লেখা UTM link |
 
 ```bash

@@ -51,6 +51,9 @@ Code পারো, মানুষ আর বিক্রি নতুন।
 | Video slow বা কাঁচা | [Editing](advanced/05-video-editing.md) | 08 |
 | Meta লাভে আছে, দ্বিতীয় platform | [TikTok](advanced/06-tiktok.md) | 17 |
 | Google Search লাভে আছে | [Shopping আর PMax](advanced/07-google-shopping-pmax.md) | 16 |
+| "সবাই বলে" আর প্রমাণ আলাদা করা | [আসল গবেষণা](advanced/08-asol-proman.md) | 15 বা 21 |
+| প্রথম campaign এর ভয় | [Meta মহড়া](advanced/09-meta-hate-kolome.md) | 14 |
+| B2B, বা দামি জিনিস | [YouTube আর LinkedIn](advanced/10-youtube-linkedin.md) | 17 |
 
 ## সপ্তাহের ছক
 

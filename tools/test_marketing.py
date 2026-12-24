@@ -1,7 +1,7 @@
 """Guide এর সংখ্যাগুলো সত্যি মেলে কিনা। চালাও: python3 tools/test_marketing.py"""
 import unittest
 
-from marketing import ab_test, breakeven, month, sample_size, utm
+from marketing import ab_test, breakeven, luck, month, sample_size, utm
 
 BOX = dict(price=990, product=480, packaging=30, cod_fee=10, return_cost=150, confirm=0.90)
 
@@ -38,6 +38,22 @@ class GuideNumbers(unittest.TestCase):
         first = breakeven(**BOX, deliver=.85)["breakeven_cpa"] - 370
         self.assertEqual((round(first), round(first + .765 * .30 * 460)), (-31, 75))
         self.assertEqual((18000 - 12000) / (48 - 40), 750)
+
+    def test_luck_table(self):
+        for n, low, high, cheap, dear in ((5, 2, 9, 167, 750), (10, 5, 15, 200, 600),
+                                          (30, 21, 39, 231, 429), (100, 84, 117, 256, 357)):
+            self.assertEqual(luck(n), (low, high))
+            self.assertEqual((round(300 * n / high), round(300 * n / low)), (cheap, dear))
+
+    def test_meta_rehearsal(self):
+        self.assertEqual((round(263 / 1.15), round(339 / 1.15), round(21000 / 229)), (229, 295, 92))
+        self.assertEqual((round(4450 / 14), round(3600 / 11), round(5900 / 29), round(21000 / 88)), (318, 327, 203, 239))
+        self.assertAlmostEqual(64 * 470 - 14 * 150 - 21000 * 1.15, 3830)
+        self.assertEqual((78 - 64, round(64 / 78, 2)), (14, 0.82))
+
+    def test_linkedin_funnel(self):
+        spend = 250 * 400
+        self.assertEqual((250 * .08, 20 * .30, spend / 20, round(spend / 6), spend), (20, 6, 5000, 16667, 100000))
 
     def test_growth_story(self):
         stages = [

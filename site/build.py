@@ -40,7 +40,7 @@ def title_of(path):
 
 
 GUIDE = [str(p.relative_to(ROOT)) for p in sorted((ROOT / "guide").glob("*.md"))]
-ADVANCED = [str(p.relative_to(ROOT)) for p in sorted((ROOT / "advanced").glob("0*.md"))]
+ADVANCED = [str(p.relative_to(ROOT)) for p in sorted((ROOT / "advanced").glob("[0-9]*.md"))]
 EXAMPLES = [str(p.relative_to(ROOT)) for p in sorted((ROOT / "example").glob("0*.md"))]
 TEMPLATES = [str(p.relative_to(ROOT)) for p in sorted((ROOT / "templates").glob("*.md")) if p.name != "README.md"]
 NAV = [("শুরু", ["MINDSET.md", "ROADMAP.md"])]
@@ -131,6 +131,20 @@ def slug(value, sep="-"):
     return re.sub(r"[^\w\u0980-\u09ff\- ]", "", value.lower()).strip().replace(" ", sep)
 
 
+def space_lists(text):
+    """GitHub starts a list right after a paragraph line. Python-Markdown wants a blank line first."""
+    out, code = [], False
+    item = re.compile(r"\s*(?:[-*]|\d+\.) ")
+    for line in text.split("\n"):
+        if line.startswith("```"):
+            code = not code
+        before = out[-1] if out else ""
+        if not code and re.match(r"(?:[-*]|\d+\.) ", line) and before.strip() and not item.match(before) and not before.startswith((" ", "#")):
+            out.append("")
+        out.append(line)
+    return "\n".join(out)
+
+
 def render(src):
     text = (ROOT / src).read_text()
     text = re.sub(r"^# .*\n", "", text, count=1)
@@ -146,7 +160,7 @@ def render(src):
             "codehilite": {"guess_lang": False, "css_class": "code"},
             "toc": {"slugify": slug, "toc_depth": "2-3"},
         }, tab_length=2)
-    body = md.convert(text)
+    body = md.convert(space_lists(text))
     for i, chart in enumerate(mermaid):
         body = body.replace(f"<p>MERMAID{i}</p>", diagram(chart, src))
     body = body.replace("<table>", '<div class="table" tabindex="0" role="group" aria-label="Table, scrolls sideways"><table>')

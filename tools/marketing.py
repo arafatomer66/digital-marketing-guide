@@ -46,6 +46,22 @@ def sample_size(base, target, confidence=0.95, power=0.80):
     return math.ceil(z * z * spread / (target - base) ** 2)
 
 
+def luck(expected, coverage=0.90):
+    """আসল গড় expected হলে, শুধু ভাগ্যে order কত থেকে কত হতে পারে (Poisson)।"""
+    if not 0 < expected <= 500:
+        raise ValueError("expected 0 থেকে 500 এর মধ্যে")
+    tail, k, total = (1 - coverage) / 2, 0, 0.0
+    chance, low = math.exp(-expected), None
+    while True:
+        total += chance
+        if low is None and total >= tail:
+            low = k
+        if total >= 1 - tail:
+            return low, k
+        k += 1
+        chance *= expected / k
+
+
 def ab_test(a_visitors, a_orders, b_visitors, b_orders):
     """দুই পাশের z test। p যত ছোট, পার্থক্যটা ভাগ্য হওয়ার সম্ভাবনা তত কম।"""
     if min(a_visitors, b_visitors) <= 0 or a_orders > a_visitors or b_orders > b_visitors:
@@ -86,6 +102,7 @@ def main():
             [("repeat", 0), ("repeat-cost", 0), ("fixed", 0)])
     command("samplesize", "A/B test এ কত visitor লাগে", ["base", "target"])
     command("abtest", "A/B test এর ফল", ["a-visitors", "a-orders", "b-visitors", "b-orders"])
+    command("luck", "শুধু ভাগ্যে order কত ওঠানামা করে", ["expected"], [("coverage", 0.90)])
     command("utm", "UTM link", ["url", "source", "medium", "campaign"], [("content", "")], kind=str)
     args = vars(parser.parse_args())
     cmd = args.pop("cmd")
@@ -110,6 +127,9 @@ def main():
             r = ab_test(**args)
             print(f"A {r['a_rate']:.2%} | B {r['b_rate']:.2%} | পার্থক্য {r['lift']:+.1%} | p = {r['p_value']:.4f}")
             print("পার্থক্যটা সম্ভবত সত্যি।" if r["p_value"] < 0.05 else "এখনও নিশ্চিত না। আগে ঠিক করা size পর্যন্ত চালাও।")
+        elif cmd == "luck":
+            low, high = luck(**args)
+            print(f"গড়ে {args['expected']:g}টা আসার কথা হলে, {args['coverage']:.0%} সময় আসবে {low} থেকে {high}টা")
         else:
             print(utm(**args))
     except ValueError as e:

@@ -39,6 +39,8 @@ Google Ads থেকেই চলে, এখন বিক্রির জন্�
 
 টাকা কম হলে founder নিজে সপ্তাহে 3টা post আর 10টা ভালো message দিলে ads এর চেয়ে বেশি ফল পাবে।
 
+দুটোরই হিসাব আর প্রথম test: [YouTube আর LinkedIn, গভীরে](../advanced/10-youtube-linkedin.md)।
+
 ## Reddit, Quora, X, Pinterest
 
 বাংলাদেশের B2C তে সাধারণত দরকার নেই। বিদেশি customer আর software হলে Reddit test করার মতো, যদি ওই community আগে বোঝো।

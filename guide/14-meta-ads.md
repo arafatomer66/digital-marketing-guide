@@ -81,6 +81,8 @@ Audience খোঁজার কাজ এখন creative করে। "দুজ
 
 পুরো তালিকা: [campaign brief](../templates/campaign-brief.md)।
 
+টাকা দেওয়ার আগে [পুরো মহড়াটা](../advanced/09-meta-hate-kolome.md) একবার করো।
+
 ## প্রথম 7 দিন
 
 | দিন | কাজ |

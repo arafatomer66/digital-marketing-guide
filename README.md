@@ -94,6 +94,9 @@ flowchart LR
 | 5 | [Video editing](advanced/05-video-editing.md) | 90 মিনিটে 3টা ad |
 | 6 | [TikTok](advanced/06-tiktok.md) | 30 দিনের পরীক্ষা |
 | 7 | [Google Shopping আর PMax](advanced/07-google-shopping-pmax.md) | Feed, আসল বাড়তি order |
+| 8 | [আসল গবেষণা](advanced/08-asol-proman.md) | eBay, Facebook এর experiment, আর ভাগ্যের হিসাব |
+| 9 | [Meta campaign এর মহড়া](advanced/09-meta-hate-kolome.md) | ঘর ধরে ধরে, টাকা ছাড়া, 14 দিনের সিদ্ধান্ত |
+| 10 | [YouTube আর LinkedIn](advanced/10-youtube-linkedin.md) | আগে অঙ্ক, পরে ads |
 
 ## হাতে কলমে
 

@@ -46,8 +46,10 @@
 | Review এর বদলে সুবিধা নিষেধ | [Google Business Profile](https://support.google.com/business/answer/3474122) | Official |
 | TikTok 25 result বা 7 দিন, video এর মাপ | [Learning phase](https://ads.tiktok.com/help/article/learning-phase), [মাপ](https://ads.tiktok.com/help/article/video-ads-specifications) | Official, জুন 2026 |
 | TikTok ad account এ বাংলাদেশ | দেশের তালিকার page খোলেনি | **অজানা**, signup এ দেখো |
+| YouTube এর ধরন, Demand Gen এর budget | [ধরন](https://support.google.com/google-ads/answer/2375464), [Demand Gen](https://support.google.com/google-ads/answer/13695777) | Official |
+| LinkedIn এর সর্বনিম্ন budget, audience | [Budget](https://business.linkedin.com/advertise/ads/best-practices/maximize-your-budget), [audience](https://www.linkedin.com/help/lms/answer/a424655) | Official |
 | Delivery 5 আর 10 দিন | [bdnews24](https://bdnews24.com/business/bangladesh-orders-e-commerce-firms-to-release-products-in-48-hours) | 2021 এর নির্দেশ, এখনকারটা যাচাই করো |
 
-**সবচেয়ে বড় ফাঁক:** এই guide এ এখনও কোনো আসল campaign এর ফল নেই, সব উদাহরণ বানানো। তুমি একটা চালালে [এই ছকে](templates/campaign-result.md) লিখে রাখো।
+**সবচেয়ে বড় ফাঁক:** এই guide এ এখনও কোনো আসল campaign এর ফল নেই, গল্পের সব উদাহরণ বানানো। আসল [গবেষণা](advanced/08-asol-proman.md) আছে, কিন্তু বিদেশের। তুমি একটা চালালে [এই ছকে](templates/campaign-result.md) লিখে রাখো।
 
 Budget ভাগ, kill নিয়ম, 20 থেকে 30 ভাগ scaling, এগুলো অভিজ্ঞতার নিয়ম, কোনো platform এর আইন না। নিজের data যা বলে সেটাই শেষ কথা।
