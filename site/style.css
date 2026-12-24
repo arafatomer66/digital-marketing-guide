@@ -389,3 +389,4 @@ h1, h2, h3, .hero h1 { line-height: 1.35; }
 .deep a:hover { color: var(--accent); } .deep .i { color: var(--accent); }
 .deep small { display: block; font-weight: 400; color: var(--soft); }
 @media (max-width: 640px) { .deep { grid-template-columns: minmax(0, 1fr); } }
+[data-theme="dark"] .stages .tabs [aria-selected="true"] { background: var(--sun); color: #2b1c00; }

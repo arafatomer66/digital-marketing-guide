@@ -82,7 +82,7 @@ Confirm এ Purchase পাঠালে thank you page এর Pixel থেকে
 
 ## প্রতিদিনের যাচাই
 
-Database এ আজকের confirmed order আর Events Manager এর server Purchase পাশাপাশি রাখো। **5 ভাগের বেশি ফারাক হলে সেদিনই খোঁজো।** এই সীমাটা আমার পরামর্শ, Meta এর নিয়ম না।
+Database এ আজকের confirmed order আর Events Manager এর server Purchase পাশাপাশি রাখো। **5 ভাগের বেশি ফারাক হলে সেদিনই খোঁজো।** এই সীমাটা একটা পরামর্শ, Meta এর নিয়ম না।
 
 ## এখন করো
 

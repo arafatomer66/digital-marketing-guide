@@ -55,6 +55,24 @@ class GuideNumbers(unittest.TestCase):
         spend = 250 * 400
         self.assertEqual((250 * .08, 20 * .30, spend / 20, round(spend / 6), spend), (20, 6, 5000, 16667, 100000))
 
+    def test_product_choice(self):
+        for price, product, extra, cpa in ((450, 210, 20, 151), (850, 420, 29, 289)):
+            self.assertEqual(round(breakeven(price, product, extra, 0, 130, .90, .85)["breakeven_cpa"]), cpa)
+
+    def test_cash_tied_up(self):
+        self.assertEqual(10 * 990 * 7 + 10 * 510 * 15 + 13 * 250 * 7, 168550)
+        per_daily_delivery = 990 * 7 + 510 * 15 + 250 * 7 / .765
+        self.assertEqual(round(85000 / per_daily_delivery), 5)
+        self.assertEqual(10 * 990 * (7 - 3), 39600)
+        gain = breakeven(**BOX, deliver=.92)["breakeven_cpa"] - breakeven(**BOX, deliver=.85)["breakeven_cpa"]
+        self.assertEqual(round(gain), 39)
+
+    def test_exam_and_calls(self):
+        self.assertEqual(round(breakeven(1200, 600, 30, 12, 150, .90, .80)["breakeven_cpa"]), 375)
+        self.assertAlmostEqual(100 / (1000 * .01 * .02), 500)
+        self.assertEqual(60 * 200 / 6, 2000)
+        self.assertAlmostEqual(60 * 200 / (60 * .8 * .5 / 3), 1500)
+
     def test_growth_story(self):
         stages = [
             (dict(orders=120, cpa=250, confirm=.90, deliver=.85, aov=990, margin=470), 92, 91080, 10840),

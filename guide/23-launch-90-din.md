@@ -36,6 +36,8 @@ Budget ধাপে ধাপে, bundle, 5 জন creator, প্রথম স�
 - Packet এর ছবি পাঠাও
 - Return এর কারণ লেখো, প্রতিটার
 
+Confirm এর script, courier তুলনা আর cash এর হিসাব: [Order থেকে টাকা হাতে](../advanced/12-order-courier-cash.md)।
+
 ## আইনি আর কাগজ
 
 এটা আইনি পরামর্শ না, নিজে যাচাই করো:

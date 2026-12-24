@@ -7,7 +7,7 @@
 **একটা product হাতে নিয়ে শুরু, শেষে নিজের হাতে লাভে ads চালানো।** Bangla তে, বাংলাদেশের বাস্তবতা ধরে: COD, return, bKash, VAT, slow internet।
 
 ![modules](https://img.shields.io/badge/modules-25-07393b?style=flat-square)
-![templates](https://img.shields.io/badge/templates-13-07393b?style=flat-square)
+![templates](https://img.shields.io/badge/templates-14-07393b?style=flat-square)
 ![examples](https://img.shields.io/badge/examples-2-07393b?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC%20BY%204.0-07393b?style=flat-square)
 
@@ -16,6 +16,7 @@
 | তুমি | রাস্তা | সময় |
 |---|---|---|
 | সবাই, আগে | [Mindset](MINDSET.md) | এক সন্ধ্যা |
+| Product ই ঠিক হয়নি | [কোন product দিয়ে শুরু](advanced/11-product-bachai.md) | এক সপ্তাহ |
 | একদম নতুন | [পুরো রাস্তা](ROADMAP.md#পুরো-রাস্তা-24-সপ্তাহ) | 24 সপ্তাহ |
 | Product আছে, বিক্রি দরকার | [বিক্রেতার রাস্তা](ROADMAP.md#বিক্রেতার-রাস্তা-12-সপ্তাহ) | 12 সপ্তাহ |
 | Software engineer | [Engineer এর রাস্তা](ROADMAP.md#software-engineer-এর-রাস্তা-14-সপ্তাহ) | 14 সপ্তাহ |
@@ -97,12 +98,17 @@ flowchart LR
 | 8 | [আসল গবেষণা](advanced/08-asol-proman.md) | eBay, Facebook এর experiment, আর ভাগ্যের হিসাব |
 | 9 | [Meta campaign এর মহড়া](advanced/09-meta-hate-kolome.md) | ঘর ধরে ধরে, টাকা ছাড়া, 14 দিনের সিদ্ধান্ত |
 | 10 | [YouTube আর LinkedIn](advanced/10-youtube-linkedin.md) | আগে অঙ্ক, পরে ads |
+| 11 | [কোন product, পাব কোথায়](advanced/11-product-bachai.md) | বাদ দেওয়া, নম্বর দেওয়া, ৳10,000 এ যাচাই |
+| 12 | [Order, courier আর cash](advanced/12-order-courier-cash.md) | Confirm script, return, টাকার হিসাব |
+| 13 | [ফোনে বিক্রি](advanced/13-phone-e-bikri.md) | 20 মিনিটের call, আপত্তি, follow up |
+| 14 | [Product এর ছবি](advanced/14-product-photo.md) | ফোনে 8টা ছবি, 3টা static ad |
+| 15 | [শেষ পরীক্ষা](advanced/15-shesh-porikkha.md) | 20 প্রশ্ন আর নিজের project |
 
 ## হাতে কলমে
 
 - [প্রথম মাসের পুরো উদাহরণ](example/01-prothom-mash.md): interview থেকে লাভের হিসাব
 - [৳1 লাখ থেকে বড় ecommerce](example/02-choto-theke-boro.md): চার ধাপ, কোথায় প্রায় ডোবে
-- [13টা template](templates/README.md), [calculator](tools/README.md), [শব্দের তালিকা](GLOSSARY.md), [উৎস](RESOURCES.md)
+- [14টা template](templates/README.md), [calculator](tools/README.md), [শব্দের তালিকা](GLOSSARY.md), [উৎস](RESOURCES.md)
 
 ## সৎ কথা
 

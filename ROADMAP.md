@@ -54,6 +54,11 @@ Code পারো, মানুষ আর বিক্রি নতুন।
 | "সবাই বলে" আর প্রমাণ আলাদা করা | [আসল গবেষণা](advanced/08-asol-proman.md) | 15 বা 21 |
 | প্রথম campaign এর ভয় | [Meta মহড়া](advanced/09-meta-hate-kolome.md) | 14 |
 | B2B, বা দামি জিনিস | [YouTube আর LinkedIn](advanced/10-youtube-linkedin.md) | 17 |
+| Product ই ঠিক হয়নি | [Product বাছাই](advanced/11-product-bachai.md) | সবার আগে |
+| Return বেশি, বা cash শেষ | [Order আর cash](advanced/12-order-courier-cash.md) | 02 বা 23 |
+| Service বা দামি জিনিস | [ফোনে বিক্রি](advanced/13-phone-e-bikri.md) | 03 |
+| ছবি কাঁচা | [Product এর ছবি](advanced/14-product-photo.md) | 08 |
+| তৈরি কিনা জানতে চাই | [শেষ পরীক্ষা](advanced/15-shesh-porikkha.md) | সবার শেষে |
 
 ## সপ্তাহের ছক
 

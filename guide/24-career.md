@@ -11,10 +11,10 @@
 | Paid ads | সংখ্যা ভালো লাগে, চাপ নিতে পারো |
 | Creative আর copy | মানুষ আর গল্প ভালো লাগে |
 | SEO | ধৈর্য আছে, লেখা আর technical দুটোই |
-| Tracking আর marketing engineering | Developer। Code আর marketing দুটোই জানা লোক কম, এটা আমার দেখা, জরিপ না |
+| Tracking আর marketing engineering | Developer। Code আর marketing দুটোই জানা লোক কম মনে হয়, এটা ধারণা, জরিপ না |
 | Email, WhatsApp, retention | গোছানো, system বানাতে ভালো লাগে |
 
-**Software engineer হলে** tracking, CAPI, automation আর report দিয়ে ঢোকো। বেশিরভাগ marketer এটা পারে না, আর বেশিরভাগ developer এর ব্যবসার দিকটা জানা নেই।
+**Software engineer হলে** tracking, CAPI, automation আর report দিয়ে ঢোকো। অনেক marketer এটা পারে না, আর অনেক developer এর ব্যবসার দিকটা জানা নেই।
 
 ## Portfolio, client ছাড়াই
 
@@ -47,7 +47,7 @@
 
 ## Client রাখা
 
-প্রতি সপ্তাহে report চাওয়ার আগেই দাও, খারাপ খবর আগে বলো, পরের পদক্ষেপ সহ। বেশিরভাগ client ফল খারাপ বলে যায় না, খবর না পেয়ে যায়।
+প্রতি সপ্তাহে report চাওয়ার আগেই দাও, খারাপ খবর আগে বলো, পরের পদক্ষেপ সহ। চুপ করে থাকলে client খারাপটাই ধরে নেয়।
 
 ## Interview তে যা জিজ্ঞেস করে
 
@@ -60,6 +60,8 @@
 ## Certificate
 
 Meta Blueprint আর Google Skillshop এর free course ভালো শেখার জন্য। Certificate CV তে সাহায্য করে, কিন্তু একটা আসল report দশটা certificate এর চেয়ে বেশি বলে।
+
+নিজেকে যাচাই করতে: [শেষ পরীক্ষা](../advanced/15-shesh-porikkha.md)।
 
 ## এখন করো
 

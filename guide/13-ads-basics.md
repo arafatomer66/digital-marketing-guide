@@ -44,7 +44,7 @@
 
 ## Budget ঠিক করা
 
-Algorithm শিখতে data লাগে। Meta তে প্রচলিত নিয়ম: একটা ad set সপ্তাহে প্রায় **50টা** optimization event পেলে learning phase থেকে বের হয়। সংখ্যাটা marketing blog এ সবাই লেখে, কিন্তু Meta এর নিজের page এ আমি মেলাতে পারিনি। তাই Ads Manager এর Delivery ঘরে যা দেখায় সেটাই ধরো।
+Algorithm শিখতে data লাগে। Meta তে প্রচলিত নিয়ম: একটা ad set সপ্তাহে প্রায় **50টা** optimization event পেলে learning phase থেকে বের হয়। সংখ্যাটা marketing blog এ সবাই লেখে, কিন্তু Meta এর নিজের page এ মিলিয়ে দেখা যায়নি। তাই Ads Manager এর Delivery ঘরে যা দেখায় সেটাই ধরো।
 
 Target CPA ৳263 হলে: 50 × 263 ÷ 7 = **দিনে প্রায় ৳1,880**, একটা ad set এ।
 
